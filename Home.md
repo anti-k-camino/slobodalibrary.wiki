@@ -7,7 +7,7 @@
 * To deploy on heroku
      * create heroku app
      * git push heroku master
-     * heroku config:set AWS_ACCESS_KEY_ID=xxx AWS_SECRET_ACCESS_KEY=yyy
+     * heroku config:set S3_ACCESS_KEY_ID=xxx S3_SECRET_ACCESS_KEY=yyy
      * heroku config:set S3_BUCKET_NAME=appname-assets
      * heroku rake db:create && rake db:migrate
 * Existinig application is running http://slobodalibrary.herokuapp.com/
